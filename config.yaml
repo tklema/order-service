@@ -1,0 +1,11 @@
+http_addr: ":8080"
+kafka_broker: "localhost:9092"
+kafka_topic: "orders"
+kafka_group_id: "order-service-group"
+cache_capacity: 3
+database_host: "localhost"
+database_port: "5432"
+database_user: "order_user" # your_user_name
+database_password: "secure_password" # your_user_password
+database_name: "order_service" #your_database_name
+database_SSLMode: "disable"
